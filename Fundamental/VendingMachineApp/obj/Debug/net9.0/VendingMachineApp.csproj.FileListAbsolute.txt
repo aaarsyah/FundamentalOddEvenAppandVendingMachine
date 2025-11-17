@@ -1,0 +1,14 @@
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\bin\Debug\net9.0\VendingMachineApp.exe
+e:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\bin\Debug\net9.0\VendingMachineApp.deps.json
+e:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\bin\Debug\net9.0\VendingMachineApp.runtimeconfig.json
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\bin\Debug\net9.0\VendingMachineApp.dll
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\bin\Debug\net9.0\VendingMachineApp.pdb
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\VendingMachineApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\VendingMachineApp.AssemblyInfoInputs.cache
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\VendingMachineApp.AssemblyInfo.cs
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\VendingMachineApp.csproj.CoreCompileInputs.cache
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\VendingMachineApp.dll
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\refint\VendingMachineApp.dll
+E:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\VendingMachineApp.pdb
+e:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\VendingMachineApp.genruntimeconfig.cache
+e:\Documents\KULIAH S1 TEKNIK INFORMATIKA\Magang MII (MetroData)\Fundamental\VendingMachineApp\obj\Debug\net9.0\ref\VendingMachineApp.dll
